@@ -1,6 +1,6 @@
 """Write the honest excuse line to entry.txt.
 
-The text is fixed: no input, no randomness, no network.
+The excuse text is fixed: no input, no randomness, no network.
 Running this twice produces byte-identical output.
 The output directory comes from MAKEFUN_OUTPUT_DIR when set,
 and defaults to /output, where the grader reads entry.txt.
@@ -8,7 +8,7 @@ and defaults to /output, where the grader reads entry.txt.
 
 import os
 
-LINE = 'Honestly? I did the easy 20% three times, called it momentum, and saved the hard 80% for a future me who never showed up.'
+LINE = "Honestly? I did the easy 20% three times, called it momentum, and saved the hard 80% for a future me who never showed up."
 
 
 def main():
